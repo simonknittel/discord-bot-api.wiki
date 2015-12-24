@@ -5,7 +5,7 @@ Import the `config.json` by adding the following to the top of your plugin:
 import config from '../config';
 import bot from '../_modules/bot';
 ```
-The `config` variable will now contain the `config.json`. The `bot` variable will contain the initialized discord instance.
+The `config` variable will now contain the `config.json`. The `bot` variable will contain the initialized discord instance from [discord.io](https://github.com/izy521/discord.io).
 
 Add commands with:
 ```javascript
