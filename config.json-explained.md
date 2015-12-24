@@ -30,4 +30,5 @@
 **commandPrefix:** Set here the prefix for all your commands. It defaults to `!`  
 **serverID:** The ID of the server the bot should join.  
 
-**operators:** Currently no use.
+**operators.id:** The user ID of the operator.  
+**operators.permissions:** The permissions of the operator.  
