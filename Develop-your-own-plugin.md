@@ -9,7 +9,7 @@ You may have to edit the path when your plugin does have a nested file structure
 
 Add commands with:
 ```javascript
-bot.addCommand('command', (user, userID, channelID, message, rawEvent) => {
+bot.addCommand('keyword', (user, userID, channelID, message, rawEvent) => {
     // Your code
 }, 'Description of your command');
 ```
