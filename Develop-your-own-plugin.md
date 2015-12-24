@@ -1,0 +1,18 @@
+Create a JavaScript file in the `_plugins` directory.
+
+Import the `config.json` by adding the following to the top of your plugin:
+```javascript
+import config from '../config';
+import bot from '../_modules/bot';
+```
+
+Add commands with:
+```javascript
+bot.addCommand('command', (user, userID, channelID, message, rawEvent) => {
+    // Your code
+}, 'Description of your command');
+```
+
+The bot will now listen to the command and execute your code if it gets triggered. The description will be automatically added to the general `commands` command. Your command will be prefixed with the `commandPrefix` defined in the `config.json`. The parameters are basically this ones https://github.com/izy521/discord.io/wiki/2.-Events#message except the `message` one. It will contain the message of the user WITHOUT the command keyword itself.
+
+For examples look at the music player plugin which comes included in the download of this bot.
