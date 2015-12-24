@@ -1,3 +1,5 @@
+The Discord Bot API runs with [babel-node](https://babeljs.io/docs/usage/cli/#babel-node), so writing in ES6 is possible.
+
 Create a JavaScript file in the `_plugins` directory.
 
 Import the `config.json` by adding the following to the top of your plugin:
