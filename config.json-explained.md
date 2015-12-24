@@ -13,8 +13,7 @@
         {
             "id": "",
             "permissions": [
-                "music player",
-                "raffle"
+                "general:rename"
             ]
         }
     ]
