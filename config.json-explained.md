@@ -35,3 +35,6 @@
 **operators:** You can give other users specific permissions by adding them here (optional).
 **operators.id:** The user ID of the operator.  
 **operators.permissions:** The permissions of the operator.  
+
+**plugins:** Here can you configure you installed plugins.  
+**plugins.commandPrefix:** Here you can customize the command prefix of this plugin.
