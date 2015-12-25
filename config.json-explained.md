@@ -5,7 +5,8 @@
         "email": "",
         "password": ""
     },
-    "ownerID": "",
+    "ownerID": "",,
+    "mentionRequired": false,
     "globalCommandPrefix": "!",
     "serverID": "",
     "operators": [
