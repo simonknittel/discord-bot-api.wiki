@@ -5,21 +5,21 @@ The Discord Bot API runs with [babel-node](https://babeljs.io/docs/usage/cli/#ba
 **Add the following to the top of your plugin:**
 ```javascript
 import config from '../config';
-import bot from '../_modules/bot';
+import {bot, api} from '../../_modules/bot';
 ```
-You may have to edit the path when your plugin does have a nested file structure. The `config` variable will now contain the `config.json`. The `bot` variable will contain the initialized discord instance from [discord.io](https://github.com/izy521/discord.io).
+You may have to edit the path when your plugin does have a nested file structure. The `config` variable will now contain the `config.json`. The `bot` variable will contain the initialized discord instance from [discord.io](https://github.com/izy521/discord.io). The `api` variable will contain all endpoints of the Discord Bot API.
 
 **Add commands with:**
 ```javascript
-bot.addCommand('keyword', (user, userID, channelID, message, rawEvent) => {
+api.addCommand('keyword', (user, userID, channelID, message, rawEvent) => {
     // Your code
 }, 'Description of your command');
 ```
 The bot will now listen to the command and execute your code if it gets triggered. The description will be automatically added to the general `commands` command. Your command will be prefixed with the `commandPrefix` defined in the `config.json`. The parameters are basically this ones https://github.com/izy521/discord.io/wiki/2.-Events#message except the `message` one. It will contain the message of the user WITHOUT the command keyword itself.
 
-**Ask for permissions (operators):**
+**Check for permissions (operators):**
 ```javascript
-bot.isOperator(userID, 'permission');
+api.isOperator(userID, 'permission');
 ```
 This function will check against the permissions and operators defined in the `config.json`.
 
