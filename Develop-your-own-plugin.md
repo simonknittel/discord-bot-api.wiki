@@ -15,7 +15,7 @@ api.addCommand('keyword', (user, userID, channelID, message, rawEvent) => {
     // Your code
 }, 'Description of your command');
 ```
-The bot will now listen to the command and execute your code if it gets triggered. The description will be automatically added to the general `commands` command. Your command will be prefixed with the `commandPrefix` defined in the `config.json`. The parameters are basically this ones https://github.com/izy521/discord.io/wiki/2.-Events#message except the `message` one. It will contain the message of the user WITHOUT the command keyword itself.
+The bot will now listen to the keyword and execute your code if it gets triggered. The description will be automatically added to the general `commands` command. Your command will be prefixed with the `commandPrefix` defined in the `config.json`. The parameters are basically this ones https://github.com/izy521/discord.io/wiki/2.-Events#message except the `message` one. It will contain the message of the user WITHOUT the command keyword itself.
 
 **Check for permissions (operators):**
 ```javascript
