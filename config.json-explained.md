@@ -18,7 +18,7 @@
     ],
     "plugins": {
         "music-bot": {
-            "commandPrefix": "music"
+            "commandPrefix": "custom-command-prefix"
         }
     }
 }
