@@ -5,7 +5,6 @@
         "email": "email@of-the.bot",
         "password": ""
     },
-    "musicLibrary": "../music",
     "ownerID": "",
     "commandPrefix": "!",
     "serverID": "",
@@ -24,7 +23,6 @@
 **credentials.email:** The email address of your bot. It is recommend to create a seperate account for your bot.  
 **credentials.password:** The password of your bot.  
 
-**musicLibrary:** Currently no use.  
 **ownerID:** The ID of your main account. This will give you the permission for some commands only the owner should be able to use.  
 **commandPrefix:** Set here the prefix for all your commands (optional). It defaults to `!`  
 **serverID:** The ID of the server the bot should join.  
