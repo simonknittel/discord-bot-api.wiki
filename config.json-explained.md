@@ -5,7 +5,7 @@
         "email": "",
         "password": ""
     },
-    "ownerID": "",,
+    "ownerID": "",
     "mentionRequired": false,
     "globalCommandPrefix": "!",
     "serverID": "",
@@ -31,6 +31,7 @@
 **credentials.password:** The password of your bot.  
 
 **ownerID:** The ID of your main account. This will give you the permission for some commands only the owner should be able to use.  
+**mentionRequired:** If set to true, you have to mention the bot directly  
 **commandPrefix:** Set here the prefix for all your commands (optional). It defaults to `!`  
 **serverID:** The ID of the server the bot should join.  
 
