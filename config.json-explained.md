@@ -20,7 +20,8 @@
         "music-bot": {
             "commandPrefix": "custom-command-prefix"
         }
-    }
+    },
+    "commandCooldown": 1000
 }
 ```
 
@@ -37,4 +38,6 @@
 **operators.permissions:** The permissions of the operator.  
 
 **plugins:** Here can you configure you installed plugins.  
-**plugins.commandPrefix:** Here you can customize the command prefix of this plugin.
+**plugins.commandPrefix:** Here you can customize the command prefix of this plugin.  
+
+**commandCooldown:** You can set a time in milliseconds which the user has to wait until a new command from him will be executed.
