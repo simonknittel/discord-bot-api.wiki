@@ -20,14 +20,15 @@
 }
 ```
 
-**credentials.name:** You can give your bot here a new name and it will change when he joins your server.  
+**credentials.name:** You can give your bot here a new name and it will change when he joins your server (optional).  
 **credentials.email:** The email address of your bot. It is recommend to create a seperate account for your bot.  
 **credentials.password:** The password of your bot.  
 
 **musicLibrary:** Currently no use.  
 **ownerID:** The ID of your main account. This will give you the permission for some commands only the owner should be able to use.  
-**commandPrefix:** Set here the prefix for all your commands. It defaults to `!`  
+**commandPrefix:** Set here the prefix for all your commands (optional). It defaults to `!`  
 **serverID:** The ID of the server the bot should join.  
 
+**operators:** You can give other users specific permissions by adding them here (optional).
 **operators.id:** The user ID of the operator.  
 **operators.permissions:** The permissions of the operator.  
