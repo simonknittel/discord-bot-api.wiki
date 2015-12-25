@@ -9,9 +9,15 @@ import {bot, api} from '../../_modules/bot';
 ```
 You may have to edit the path when your plugin does have a nested file structure. The `config` variable will now contain the `config.json`. The `bot` variable will contain the initialized discord instance from [discord.io](https://github.com/izy521/discord.io). The `api` variable will contain all endpoints of the Discord Bot API.
 
+**Register your plugin:**
+```javascript
+let plugin = api.registerPlugin('name-of-your-plugin', 'default-command-prefix');
+```
+You can let the user now configure your plugin in the `config.json`. The default command prefix will be used, when the user did not set a custom command prefix for your plugin in the `config.json`.
+
 **Add commands with:**
 ```javascript
-api.addCommand('keyword', (user, userID, channelID, message, rawEvent) => {
+plugin.addCommand('keyword', (user, userID, channelID, message, rawEvent) => {
     // Your code
 }, 'Description of your command');
 ```
