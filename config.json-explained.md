@@ -1,21 +1,26 @@
 ```json
 {
     "credentials": {
-        "name": "Name of your bot",
-        "email": "email@of-the.bot",
+        "name": "",
+        "email": "",
         "password": ""
     },
     "ownerID": "",
-    "commandPrefix": "!",
+    "globalCommandPrefix": "!",
     "serverID": "",
     "operators": [
         {
             "id": "",
             "permissions": [
-                "general:rename"
+                "music-bot:enter"
             ]
         }
-    ]
+    ],
+    "plugins": {
+        "music-bot": {
+            "commandPrefix": "music"
+        }
+    }
 }
 ```
 
