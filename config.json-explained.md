@@ -43,3 +43,7 @@
 **plugins.commandPrefix:** Here you can customize the command prefix of this plugin.  
 
 **commandCooldown:** You can set a time in milliseconds which the user has to wait until a new command from him will be executed.
+
+Need help?
+---
+Join my Discord server: https://discord.gg/0jV29zKlvdJbDx3f
