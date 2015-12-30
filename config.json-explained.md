@@ -21,11 +21,12 @@
     "plugins": {
         "music-bot": {
             "commandPrefix": "music",
-            "library": "../music"
+            "library": "../music",
+            "skipLimit": 1,
+            "announceSongs": true
         }
     }
 }
-
 ```
 
 **credentials.name:** You can give your bot here a new name and it will change when he joins your server (optional).  
