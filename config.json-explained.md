@@ -1,7 +1,7 @@
 ```json
 {
     "credentials": {
-        "name": "",
+        "name": "Bot (!commands)",
         "email": "",
         "password": ""
     },
@@ -9,40 +9,35 @@
     "mentionRequired": false,
     "globalCommandPrefix": "!",
     "serverID": "",
+    "commandCooldown": 1000,
     "operators": [
         {
             "id": "",
             "permissions": [
-                "music-bot:enter"
+                "general:kill"
             ]
         }
-    ],
-    "plugins": {
-        "music-bot": {
-            "commandPrefix": "custom-command-prefix"
-        }
-    },
-    "commandCooldown": 1000
+    ]
 }
+
 ```
 
 **credentials.name:** You can give your bot here a new name and it will change when he joins your server (optional).  
-**credentials.email:** The email address of your bot. It is recommend to create a seperate account for your bot.  
-**credentials.password:** The password of your bot.  
+**credentials.email:** The email address of your bot. It is recommend to create a seperate account for your bot (required).  
+**credentials.password:** The password of your bot (required).  
 
 **ownerID:** The ID of your main account. This will give you the permission for some commands only the owner should be able to use.  
-**mentionRequired:** If set to true, you have to mention the bot directly  
+**mentionRequired:** If set to true, you have to mention the bot directly (optional).  
 **commandPrefix:** Set here the prefix for all your commands (optional). It defaults to `!`  
-**serverID:** The ID of the server the bot should join.  
+**serverID:** The ID of the server the bot should join (required).  
+**commandCooldown:** You can set a time in milliseconds which the user has to wait until a new command from him will be executed (optional).  
 
 **operators:** You can give other users specific permissions by adding them here (optional).
-**operators.id:** The user ID of the operator.  
-**operators.permissions:** The permissions of the operator.  
+**operators.id:** The user ID of the operator (required).  
+**operators.permissions:** The permissions of the operator (optional).  
 
 **plugins:** Here can you configure you installed plugins.  
 **plugins.commandPrefix:** Here you can customize the command prefix of this plugin.  
-
-**commandCooldown:** You can set a time in milliseconds which the user has to wait until a new command from him will be executed.
 
 Need help?
 ---
