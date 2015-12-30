@@ -35,3 +35,7 @@ import './_plugins/name-of-your-plugin';
 ```
 
 **For examples** look at the [music bot plugin](https://github.com/simonknittel/discord-bot-api/tree/master/_plugins/music-bot) which comes included in the download of the Discord Bot API.
+
+Need help?
+---
+Join my Discord server: https://discord.gg/0jV29zKlvdJbDx3f
