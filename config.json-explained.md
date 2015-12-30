@@ -6,9 +6,9 @@
         "password": ""
     },
     "ownerID": "",
+    "serverID": "",
     "mentionRequired": false,
     "globalCommandPrefix": "!",
-    "serverID": "",
     "commandCooldown": 1000,
     "operators": [
         {
@@ -27,9 +27,9 @@
 **credentials.password:** The password of your bot (required).  
 
 **ownerID:** The ID of your main account. This will give you the permission for some commands only the owner should be able to use.  
+**serverID:** The ID of the server the bot should join (required).  
 **mentionRequired:** If set to true, you have to mention the bot directly (optional).  
 **commandPrefix:** Set here the prefix for all your commands (optional). It defaults to `!`  
-**serverID:** The ID of the server the bot should join (required).  
 **commandCooldown:** You can set a time in milliseconds which the user has to wait until a new command from him will be executed (optional).  
 
 **operators:** You can give other users specific permissions by adding them here (optional).
