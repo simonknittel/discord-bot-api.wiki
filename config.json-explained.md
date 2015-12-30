@@ -20,7 +20,8 @@
     ],
     "plugins": {
         "music-bot": {
-            "commandPrefix": "music"
+            "commandPrefix": "music",
+            "library": "../music"
         }
     }
 }
