@@ -17,7 +17,12 @@
                 "general:kill"
             ]
         }
-    ]
+    ],
+    "plugins": {
+        "music-bot": {
+            "commandPrefix": "music"
+        }
+    }
 }
 
 ```
