@@ -1,24 +1,36 @@
 ```json
 {
     "credentials": {
-        "name": "Bot (!commands)",
+        "name": "Bot - !commands",
         "email": "",
         "password": ""
     },
     "ownerID": "",
     "serverID": "",
+    "invites": [
+        ""
+    ],
     "mentionRequired": false,
     "globalCommandPrefix": "!",
     "commandCooldown": 1000,
-    "operators": [
-        {
-            "id": "",
+    "operators": {
+        "": {
             "permissions": [
                 "general:kill"
             ]
         }
-    ],
+    },
     "plugins": {
+        "general": {
+            "commands": {
+                "kill": {
+                    "requirePermission": true
+                },
+                "config": {
+                    "requirePermission": true
+                }
+            }
+        },
         "music-bot": {
             "commandPrefix": "music",
             "library": "../music",
@@ -39,8 +51,7 @@
 **commandPrefix:** Set here the prefix for all your commands (optional). It defaults to `!`  
 **commandCooldown:** You can set a time in milliseconds which the user has to wait until a new command from him will be executed (optional).  
 
-**operators:** You can give other users specific permissions by adding them here (optional).
-**operators.id:** The user ID of the operator (required).  
+**operators:** You can give other users specific permissions by adding them here (optional). The object key will be the user id.  
 **operators.permissions:** The permissions of the operator (optional).  
 
 **plugins:** Here can you configure you installed plugins.  
