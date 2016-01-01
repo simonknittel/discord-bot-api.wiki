@@ -58,6 +58,7 @@
 
 **plugins:** Here can you configure you installed plugins.  
 **plugins.commandPrefix:** Here you can customize the command prefix of this plugin (optional). It defaults to a prefix defined by the plugin itself.  
+
 The other properties listed here a plugin specific.
 
 Need help?
