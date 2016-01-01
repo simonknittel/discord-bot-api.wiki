@@ -47,7 +47,7 @@
 
 **ownerID:** The ID of your main account. This will give you the permission for some commands only the owner should be able to use.  
 **serverID:** The ID of the server the bot should join (required).  
-**invites:** You can define here multiple invite URLs of servers the bot will automatically join (they should look like: https://discord.gg/0jV29zKlvdJbDx3f). Other formats of invite URLs aren't possible right now.
+**invites:** You can define here multiple invite URLs of servers the bot will automatically join (they should look like: https://discord.gg/0jV29zKlvdJbDx3f). Other formats of invite URLs aren't possible right now.  
 **mentionRequired:** If set to true, you have to mention the bot directly (optional).  
 **commandPrefix:** Set here the prefix for all your commands (optional). It defaults to `!`  
 **commandCooldown:** You can set a time in milliseconds which the user has to wait until a new command from him will be executed (optional).  
