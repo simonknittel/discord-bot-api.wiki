@@ -35,11 +35,7 @@ let plugin = {
 export default plugin;
 ```
 
-**Enable the plugin by adding the following to the top of the [plugins.js](https://github.com/simonknittel/discord-bot-api/blob/master/_modules/plugins.js):**
-```javascript
-import yourPlugin from '../_plugins/your-plugin';
-plugins.yourPlugin = yourPlugin;
-```
+**Enable the plugin by starting up your bot and enter `!enable your-plugin`**
 
 Examples
 ---
