@@ -54,7 +54,7 @@
 **commandCooldown:** You can set a time in milliseconds which the user has to wait until a new command from him will be executed (optional).  
 
 **operators:** You can give other users specific permissions by adding them here (optional). The object key will be the user id.  
-**operators.permissions:** The permissions of the operator (optional). You can give the user a wildcaard `*` as permission to grant him all permissions.  
+**operators.permissions:** The permissions of the operator (optional). You can give the user a wildcard `*` as permission to grant him all permissions.  
 
 **plugins:** Here can you configure you installed plugins.  
 **plugins.commandPrefix:** Here you can customize the command prefix of this plugin (optional). It defaults to a prefix defined by the plugin itself.  
