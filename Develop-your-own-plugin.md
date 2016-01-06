@@ -11,7 +11,7 @@ let plugin = {
         your: { // This key defines the keyword this command listens to
             fn: (user, userID, channelID, message, rawEvent) => { // Parameters which are set by discord.io (see here: https://github.com/izy521/discord.io/wiki/2.-Events#message)
                 // Your code here
-            }
+            },
             description: 'Returns the global command prefix', // The description will be displayed by the general '!commands' command
         },
     },
