@@ -33,6 +33,11 @@
             }
         },
         "music-bot": {
+            "commands": {
+                "add": {
+                    "channel": "#music"
+                }
+            },
             "commandPrefix": "music",
             "library": "../music",
             "skipLimit": 1,
@@ -60,6 +65,7 @@
 
 **plugins:** Here can you configure you installed plugins.  
 **plugins.commandPrefix:** Here you can customize the command prefix of this plugin (optional). It defaults to a prefix defined by the plugin itself.  
+**plugins.channel:** You can define here a text channel which the command listens to. If it's not set, it will listen to all channels.
 
 The other properties listed here are plugin specific.
 
