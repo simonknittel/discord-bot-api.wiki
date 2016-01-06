@@ -34,7 +34,6 @@ import configModule from '../modules/config';
 ```javascript
 configModule.get().globalCommandPrefix // Returns the globalCommandPrefix set by the config.json
 ```
-**3. Enable the plugin by starting up your bot and enter `!enable your-plugin`**
 
 I want to check if a user has a specific permission
 ---
