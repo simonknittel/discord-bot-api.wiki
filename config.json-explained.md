@@ -24,10 +24,10 @@
     "plugins": {
         "general": {
             "commands": {
-                "kill": {
-                    "requirePermission": true
+                "about": {
+                    "requirePermission": false
                 },
-                "config": {
+                "kill": {
                     "requirePermission": true
                 }
             }
@@ -42,7 +42,8 @@
             "library": "../music",
             "skipLimit": 1,
             "announceSongs": true,
-            "autoJoinVoiceChannel": "General"
+            "autoJoinVoiceChannel": "General",
+            "maxLength": 15
         }
     }
 }
@@ -66,6 +67,9 @@
 **plugins:** Here can you configure you installed plugins.  
 **plugins.commandPrefix:** Here you can customize the command prefix of this plugin (optional). It defaults to a prefix defined by the plugin itself.  
 **plugins.channel:** You can define here a text channel which the command listens to. If it's not set, it will listen to all channels.
+**plugins.commands** You can configure here each command individually  
+**plugins.commands.requirePermission** If set to true, it will require permission for this command. If set to false, it will not. If unset it will default to the plugins default.  
+**plugins.commands.channel** If set, the command will only work in this channel. If unset, it will work in every channel.  
 
 The other properties listed here are plugin specific.
 
