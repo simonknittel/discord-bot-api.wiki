@@ -14,6 +14,9 @@
     "globalCommandPrefix": "!",
     "reloadConfig": 5,
     "commandCooldown": 1000,
+    "ignoreChannels": [
+        "#bot-free-channel"
+    ],
     "operators": {
         "": {
             "permissions": [
@@ -60,6 +63,7 @@
 **commandPrefix:** Set here the prefix for all your commands (optional). It defaults to `!`  
 **reloadConfig:** Set here how fast (in seconds) your `config.json` should be reloaded automatically without restarting the bot (optional).It default to every 5 seconds. Settings it to `0` disables it.  
 **commandCooldown:** You can set a time in milliseconds which the user has to wait until a new command from him will be executed (optional).  
+**ignoreChannels:** Here you can define which channels should be ignored by your bot.  
 
 **operators:** You can give other users specific permissions by adding them here (optional). The object key will be the user id.  
 **operators.permissions:** The permissions of the operator (optional). You can give the user a wildcard `*` as permission to grant him all permissions.  
